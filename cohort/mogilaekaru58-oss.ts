@@ -1,4 +1,3 @@
-
 interface CohortMember {
   name: string;
   location: string;
@@ -19,7 +18,7 @@ const member: CohortMember = {
 };
 
 function introduce(member: CohortMember): string {
-  return `My name is ${member.name}, I am from ${member.location}. My goals are to ${member.goals.join(", ")}. My GitHub profile is ${member.githubUrl}.`;
+  return `My name is ${member.name}, I am from ${member.location}, my goals are to ${member.goals.join(", ")}, and my GitHub profile is ${member.githubUrl}`;
 }
 
 console.log(introduce(member));
